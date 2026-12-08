@@ -4,7 +4,7 @@ const inputs = 15;         // 6 general values + 9 grid cells
 const cell = 20;           // grid cell size in pixels
 const decision_delay = 3;     // frames between decisions
 const gamma = 0.95;         // how much later rewards count, still dont entirely understand the math but i know its needed
-const save_local = 'localstorage://RedTeamBrain';
+const save_local = 'localstorage://red-brain-grid';
 
 
 // ------ machine learning logic ------
