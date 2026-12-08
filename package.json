@@ -1,0 +1,26 @@
+{
+  "name": "lasertagwithmachinelearning",
+  "version": "1.0.0",
+  "description": "lasertag",
+  "homepage": "https://github.com/Tuckermk/LaserTagWithMachineLearning#readme",
+  "bugs": {
+    "url": "https://github.com/Tuckermk/LaserTagWithMachineLearning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tuckermk/LaserTagWithMachineLearning.git"
+  },
+  "license": "ISC",
+  "author": "me",
+  "type": "commonjs",
+  "main": "server.js",
+  
+  "scripts": {
+    "test": "test",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "express": "^5.3.0"
+  }
+}
